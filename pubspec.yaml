@@ -1,0 +1,50 @@
+name: Bill
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.6.1 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  pdf: ^3.10.4
+  printing: ^5.11.0
+  path_provider: ^2.0.15
+  intl: ^0.18.0
+  image_picker: ^1.0.7 
+  flutter_native_splash: ^2.3.10  # Added for splash screen
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1  # Added for app icon
+
+flutter:
+  uses-material-design: true
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/img1.jpeg"  # Path to your app icon
+  # adaptive_icon_background: "#074463"  # Background color
+  adaptive_icon_foreground: "assets/img1.jpeg"  # Foreground image (Android adaptive icons)
+
+flutter_native_splash:
+  android: true
+  ios: true
+  color: "#074463"  # Background color (same as your theme color)
+  image: "assets/img1.jpeg"  # Path to your splash screen logo
+  # fullscreen: true  # Optional: removes status bar during splash screen
+  android_12:
+    image: "assets/img1.jpeg"
+    # icon_background_color: "#074463"
+  web: false
+
